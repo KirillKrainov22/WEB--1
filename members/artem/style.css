@@ -60,3 +60,13 @@ li { margin:7px 0; }
 .basket-copy h3 { font-size:30px; line-height:1.2; }
 @media(max-width:760px) { .portrait img { height:500px; } .gallery { gap:12px; } .media figcaption { font-size:13px; } .basket-card { grid-template-columns:1fr; } .basket-photo { height:360px; } .basket-copy { padding:24px; } }
 @media(max-width:420px) { .gallery { grid-template-columns:1fr; gap:24px; } .media { width:min(100%,300px); margin:auto; } .media figcaption { font-size:16px; } }
+
+.projects-heading { display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap; }
+.projects-heading h2 { margin:8px 0; }
+.projects-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr)); gap:18px; margin-top:24px; }
+.project-card { display:flex; flex-direction:column; min-width:0; padding:24px; border:1px solid var(--border); border-radius:14px; background:var(--surface); overflow-wrap:anywhere; }
+.project-card h3 { margin-top:0; }
+.project-card p { flex:1; white-space:pre-wrap; }
+.project-card a { color:var(--accent); text-decoration:underline; }
+.project-language { font-size:13px; color:var(--muted); margin-bottom:12px; }
+button:disabled { cursor:wait; opacity:.65; }
