@@ -1,0 +1,4 @@
+.contact { display:flex; justify-content:space-between; align-items:center; gap:24px; }
+.contact h2 { margin-bottom:0; }
+.links { display:flex; flex-wrap:wrap; gap:10px; }
+@media(max-width:760px) { .contact { align-items:flex-start; flex-direction:column; } }

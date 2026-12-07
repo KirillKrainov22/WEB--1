@@ -4,49 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Артем Соловьев — участник №4</title>
-  <link rel="stylesheet" href="./style.css">
-  <script type="module" src="./script.js"></script>
 </head>
 <body class="dark-theme">
-  <header class="header wrap">
-    <a href="../../index.html">← На главную</a>
-    <span class="number">УЧАСТНИК / 04</span>
-    <button id="theme-button" class="button secondary" type="button">Светлая тема</button>
-  </header>
-  <main class="wrap">
-    <section class="hero">
-      <div class="intro">
-        <p class="eyebrow">Спорт. Музыка. Путешествия.</p>
-        <h1>Артем<br>Соловьев<span class="dot">.</span></h1>
-        <p class="lead">Люблю движение — на баскетбольной площадке и за её пределами.</p>
-        <p>Занимаюсь спортом с трёх лет: в детстве это была борьба, позже — тайский бокс. Но главным спортом для меня остаётся баскетбол ❤️ Люблю путешествовать, открывать новые места и вести активный образ жизни.</p>
-        <div class="tags"><span>🏀 Баскетбол</span><span>Путешествия</span><span>Активный отдых</span></div>
-      </div>
-      <figure class="portrait"><img src="./images/photo.jpg" alt="Артем на сапборде во время путешествия" width="1152" height="2048"></figure>
-    </section>
-    <section class="section" aria-labelledby="favorites-title">
-      <p class="eyebrow">То, что нравится</p><h2 id="favorites-title">В свободное время</h2>
-      <div class="interest-block"><h3>В наушниках</h3><div class="gallery albums"><figure class="media"><img src="./images/pharaoh.jpg" alt="Обложка альбома PHARAOH" loading="lazy"><figcaption>PHARAOH</figcaption></figure><figure class="media"><img src="./images/scriptonite.jpg" alt="Обложка альбома Скриптонита" loading="lazy"><figcaption>Скриптонит</figcaption></figure><figure class="media"><img src="./images/guf.jpg" alt="Обложка альбома GUF «Дома»" loading="lazy"><figcaption>GUF</figcaption></figure></div></div>
-      <div class="interest-block"><h3>На экране</h3><div class="gallery posters"><figure class="media"><img src="./images/fight-club.jpg" alt="Постер фильма «Бойцовский клуб»" loading="lazy"><figcaption>Бойцовский клуб</figcaption></figure><figure class="media"><img src="./images/fast-furious.jpg" alt="Постер фильма «Форсаж»" loading="lazy"><figcaption>Форсаж</figcaption></figure><figure class="media"><img src="./images/casino-royale.jpg" alt="Постер фильма «Казино Рояль»" loading="lazy"><figcaption>Казино Рояль</figcaption></figure></div></div>
-      <article class="basket-card">
-        <img class="basket-photo" src="./images/basketball.jpg" alt="Баскетболист с мячом" loading="lazy">
-        <div class="basket-copy"><p class="eyebrow">На площадке</p><h3>Баскетбол — моя игра</h3><p>Мой основной спорт и любимый способ провести время.</p><button id="basket-button" class="button" type="button">Бросить мяч 🏀</button><p id="basket-result" class="result" aria-live="polite">Попадания: 0</p></div>
-      </article>
-    </section>
-    <section class="projects section" aria-labelledby="projects-title">
-      <div class="projects-header">
-        <div>
-          <p class="eyebrow">Разработка</p>
-          <h2 id="projects-title">Мои проекты</h2>
-        </div>
-        <button id="projects-refresh" class="button secondary" type="button" aria-controls="projects-list">Обновить</button>
-      </div>
-      <p id="projects-status" class="projects-status" role="status" aria-live="polite" aria-atomic="true"></p>
-      <div id="projects-list" class="projects-list" aria-busy="false"></div>
-    </section>
-    <section class="contact section"><div><p class="eyebrow">Остаёмся на связи</p><h2>Где меня найти</h2></div><div class="contact-links"><a class="button" href="https://t.me/Solovievrtem">Telegram ↗</a><a class="button secondary" href="https://github.com/Antei22">GitHub ↗</a></div></section>
-  </main>
-  <footer class="footer wrap"><span>© 2026 Артем Соловьев</span><a href="../../index.html#team">Все участники →</a></footer>
-  <script type="module" src="./projects.js"></script>
+  <div id="root"></div>
+  <script type="module" src="./src/main.tsx"></script>
 </body>
 </html>

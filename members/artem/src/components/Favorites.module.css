@@ -1,0 +1,11 @@
+.interest { margin:32px 0 44px; }
+.interest > h3 { margin-bottom:18px; }
+.gallery { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:22px; }
+.media { margin:0; min-width:0; }
+.media img { display:block; width:100%; border-radius:12px; border:1px solid var(--border); transition:transform .2s; }
+.media:hover img { transform:translateY(-4px); }
+.albums img { aspect-ratio:1; object-fit:cover; }
+.posters img { aspect-ratio:2 / 3; object-fit:contain; background:#0b0b0b; }
+.media figcaption { margin-top:12px; font-weight:bold; font-size:16px; }
+@media(max-width:760px) { .gallery { gap:12px; } .media figcaption { font-size:13px; } }
+@media(max-width:420px) { .gallery { grid-template-columns:1fr; gap:24px; } .media { width:min(100%,300px); margin:auto; } .media figcaption { font-size:16px; } }
